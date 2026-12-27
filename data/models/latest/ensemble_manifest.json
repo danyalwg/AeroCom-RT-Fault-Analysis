@@ -1,0 +1,37 @@
+{
+    "type":  "aerocom_weighted_ensemble",
+    "class_labels":  [
+                         "healthy",
+                         "noise",
+                         "clipping",
+                         "frequency_drift",
+                         "fading",
+                         "band_limited",
+                         "hum_interference"
+                     ],
+    "members":  [
+                    {
+                        "name":  "STFT CNN",
+                        "kind":  "cnn",
+                        "feature_type":  "stft",
+                        "path":  "stft/best.pt",
+                        "weight":  0.58
+                    },
+                    {
+                        "name":  "Mel CNN",
+                        "kind":  "cnn",
+                        "feature_type":  "mel",
+                        "path":  "mel/best.pt",
+                        "weight":  0.34
+                    },
+                    {
+                        "name":  "Enhanced Audio Feature Classifier",
+                        "kind":  "tabular",
+                        "feature_type":  "handcrafted_enhanced",
+                        "path":  "audio_features/best.joblib",
+                        "weight":  0.08
+                    }
+                ],
+    "low_confidence_threshold":  0.45,
+    "disagreement_threshold":  0.35
+}
