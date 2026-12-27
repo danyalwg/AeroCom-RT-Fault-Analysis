@@ -1,4 +1,4 @@
-# AeroCom RT Analysis
+# AeroCom RT Fault Analysis
 
 [Install](#install-and-run) · [Analyze a WAV](#command-line-analysis) · [Interpret results](#understanding-the-results) · [Troubleshoot](#troubleshooting) · [Train models](https://github.com/danyalwg/AeroCom-Fault-Training)
 
